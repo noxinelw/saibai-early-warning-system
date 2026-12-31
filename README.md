@@ -1,8 +1,11 @@
 # Enhancement of Early Warning Systems on Saibai
 
 **Project Type:** Group project (EWB Challenge, six-person team)  
+
 **Completed:** 16 May 2024
+
 **Author / Contributions:** William Wu, Desktop Dominators Team
+
 **Design Area:** 6, ICT (6.1 Early Warning Systems)
 
 > Note: This is a publicly shareable version of a collaborative university group proposal. Teammates' full names, tutorial identifiers, and internal assessment details have been removed for privacy.
